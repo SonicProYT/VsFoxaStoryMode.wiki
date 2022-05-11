@@ -1,3 +1,4 @@
+# Functions
 * readFile(): Pretty much the same as getTextFromFile(), but useful in case the callback is faulty in your build (0.5.1) or missing. Searches for files inside mods/ or your mod folder.
 * fileExists(): A good safety net before trying to load sounds or sprites that don't exist, avoiding potential crashes. It quickly checks if a given file exists and returns a boolean value (true or false) confirming it. It uses the same search criteria as readFile().
 * readLines(): It does the same as readFile(), except this one will return an array table containing all lines by separate.
